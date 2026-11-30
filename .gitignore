@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+
+# Database backups
+server/backups/
+
+# Student credentials
+server/credentials/
+
+# Uploaded user files and resumes
+server/uploads/
+
+# Temporary files
+*.timestamp-*.mjs
+
+# Internal diagnostic scripts
+server/scripts/
+
+# Uploaded SDP content
+client/public/uploads/
+
+# Temporary Vite files
+*.timestamp-*.mjs
