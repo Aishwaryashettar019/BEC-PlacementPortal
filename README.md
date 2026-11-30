@@ -205,16 +205,20 @@ This project includes sample company and placement drive information for demonst
 ## 📸 Project Screenshots
 
 ### Homepage
-![Homepage](screenshots/01-homepage.png)
+<img width="1917" height="910" alt="image" src="https://github.com/user-attachments/assets/e2f73248-6fd0-4d96-92e9-6ffd6fae150e" />
+
 
 ### Placement Drives
-![Placement Drives](screenshots/05-placement-drives.png)
+<img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/2b7820a3-eb3e-4b56-b525-8572158c8397" />
+
 
 ### Skill Development Programs
-![SDP Trainings](screenshots/07-sdp-trainings.png)
+<img width="1912" height="917" alt="image" src="https://github.com/user-attachments/assets/861c3ced-833f-4290-8303-24f8caaa949d" />
+
 
 ### Admin Dashboard
-![Admin Dashboard](screenshots/08-admin-analytics-dashboard.png)
+<img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/66681be6-06d4-45be-b2c9-f428387ad60c" />
+
 
 ## 👩‍💻 Developed By
 
