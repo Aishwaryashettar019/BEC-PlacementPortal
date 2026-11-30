@@ -202,6 +202,20 @@ This project includes sample company and placement drive information for demonst
 - Integration with external recruitment platforms.
 - Deployment with cloud-based infrastructure.
 
+## 📸 Project Screenshots
+
+### Homepage
+![Homepage](screenshots/01-homepage.png)
+
+### Placement Drives
+![Placement Drives](screenshots/05-placement-drives.png)
+
+### Skill Development Programs
+![SDP Trainings](screenshots/07-sdp-trainings.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/08-admin-analytics-dashboard.png)
+
 ## 👩‍💻 Developed By
 
 **Aishwarya Shettar**
